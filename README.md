@@ -6,7 +6,7 @@
 <br clear="both" />
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:05060a,55:0f3b33,100:1DCD9F&text=Manish%20Khadka&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Team%20Lead%20%C2%B7%20Kathmandu%2C%20Nepal&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Manish Khadka" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:05060a,55:0f3b33,100:1DCD9F&text=Manish%20Khadka&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Kathmandu%2C%20Nepal&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Manish Khadka" />
 </p>
 
 <p align="center">
@@ -30,13 +30,18 @@
 <tr>
 <td width="58%" valign="top">
 
-I'm a **Full Stack Developer** and **Team Lead / Technical Coordinator** based in Kathmandu, Nepal. I build fast, SEO-friendly web apps with **Next.js, React and TypeScript** on the front end and **Java Spring Boot and Node.js** on the back end — and ship them to production on Vercel, VPS and cPanel.
+I'm a **Full Stack Developer** based in Kathmandu, Nepal. Over 4+ years I grew from a React/Next.js intern into a developer others rely on, and I've delivered **40+ websites and web apps** for news, travel, education, e-commerce and NGO clients. I build fast, SEO-friendly apps with **Next.js, React and TypeScript** on the front end and **Node.js (Express, Fastify) and Java Spring Boot** on the back end, then ship and run them in production on Linux VPS and Vercel.
 
-- 🧭 Leading multi-developer teams — GitLab/GitHub workflows, CI/CD, sprint planning
-- 🏗️ Designing scalable REST APIs & microservices with Spring Boot
-- ⚡ Obsessed with Core Web Vitals, technical SEO and clean UI
-- 🤖 Using AI automation in day-to-day engineering
-- 🌱 Currently learning **Blockchain**
+I also hold a **Master's in Rural Development** from Tribhuvan University, so I care about software that works for real people, not just clean code.
+
+**What I work on**
+
+- 🏗️ **Full stack apps:** Next.js, React, TypeScript, Node.js, Spring Boot
+- 🔐 **APIs & data:** REST APIs, JWT and role-based auth, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle
+- 🚢 **DevOps:** Docker, PM2, Nginx, SSL and Cloudflare on Linux VPS, with separate staging and production
+- 🧭 **Process:** GitHub/GitLab workflows, CI/CD, code reviews, sprint planning, leading about 70 interns, developers, QA, DevOps and designers
+- 🤖 **AI:** LLM APIs, AI agents, RAG and automation to build and ship faster
+- ⚡ **Quality:** Core Web Vitals, technical SEO and clean UI
 
 </td>
 <td width="42%" valign="top">
@@ -44,15 +49,37 @@ I'm a **Full Stack Developer** and **Team Lead / Technical Coordinator** based i
 | | |
 |:--|:--|
 | 📍 **Location** | Kathmandu, Nepal |
-| 💼 **Role** | Team Lead · Full Stack |
-| 🚀 **Shipped** | 60+ websites & apps |
+| 💼 **Role** | Full Stack Developer |
+| 🚀 **Shipped** | 40+ websites & apps |
 | 👥 **Led** | ~70 interns, devs, QA, DevOps |
 | 🎓 **Education** | BCA · Master's, Rural Dev. |
+| 🧪 **Learning** | Blockchain · AWS/Azure |
 | 🗣️ **Languages** | Nepali · English · Hindi |
+| 📬 **Open to** | Full stack · backend roles, remote OK |
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+## `—— SELECTED WORK`
+
+| Project | What it is |
+|:--|:--|
+| [The Everest News](https://theeverestnews.com) | Bilingual (Nepali and English) 24-hour news portal with separate editions, author management and publishing |
+| [Wonder Travelers](https://wondertravelers.com) | Nepal travel and tourism platform, built for SEO and fast loading |
+| [EverestKit](https://everestkit.com) | Online tools platform (PDF tools, image editing) with blog pages ready for Google AdSense |
+| [Antik Vault](https://antikvault.com) | Platform for rare coins, banknotes and collectibles with a fast static build |
+| [Shirijanga](https://shirijanga.com) | Foreign-study consultancy website with production and staging environments |
+
+## `—— BUILDING IN PUBLIC: BLOCKCHAIN`
+
+I'm learning Web3 by building and sharing everything openly:
+
+- 📘 **[Learning Blockchain in 15 Days](https://github.com/Khadka1996/Learning-Blockchain)**: hashing to zero-knowledge proofs, tested code and a free 84-page study guide
+- 🛠️ **[30 Days of Building Blockchain](https://github.com/Khadka1996/30-Days-of-Building-Blockchain)**: 27 tested, security-reviewed Solidity projects, a certificate-verification capstone for Nepal (Pramaan) and a bonus DeFi protocol (Himal Protocol)
+- 🥟 **[TestMomo](https://github.com/Khadka1996/testmomo-demo)**: a Sepolia testnet meme coin demo that shows what locks and vesting can and can't protect
 
 <br/>
 
