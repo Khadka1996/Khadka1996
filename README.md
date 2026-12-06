@@ -67,7 +67,9 @@ I also hold a **Master's in Rural Development** from Tribhuvan University, so I 
 
 | Project | What it is |
 |:--|:--|
-| [The Everest News](https://theeverestnews.com) | Bilingual (Nepali and English) 24-hour news portal with separate editions, author management and publishing |
+| [Image Weekly](https://imagesamachar.com) | Nepali-first news portal with a Sanity Studio for editors, ad positions, breaking news and an e-paper with an archive of past editions |
+| [News platform](https://github.com/Khadka1996/news-server) | `news-server` (Node.js, TypeScript, Prisma, Redis, health checks, integration tests) and `news-client` (Next.js) behind multi-site news portals |
+| [EverestMart](https://github.com/Khadka1996/multivendor) | Shopify-style multi-vendor commerce backend where each vendor runs their own brand |
 | [Wonder Travelers](https://wondertravelers.com) | Nepal travel and tourism platform, built for SEO and fast loading |
 | [EverestKit](https://everestkit.com) | Online tools platform (PDF tools, image editing) with blog pages ready for Google AdSense |
 | [Antik Vault](https://antikvault.com) | Platform for rare coins, banknotes and collectibles with a fast static build |
