@@ -39,7 +39,7 @@ I also hold a **Master's in Rural Development** from Tribhuvan University, so I 
 - 🏗️ **Full stack apps:** Next.js, React, TypeScript, Node.js, Spring Boot
 - 🔐 **APIs & data:** REST APIs, JWT and role-based auth, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle
 - 🚢 **DevOps:** Docker, PM2, Nginx, SSL and Cloudflare on Linux VPS, with separate staging and production
-- 🧭 **Process:** GitHub/GitLab workflows, CI/CD, code reviews, sprint planning, leading about 70 interns, developers, QA, DevOps and designers
+- 🧭 **Process:** GitHub/GitLab workflows, CI/CD, code reviews, sprint planning, leading and mentoring 45+ interns
 - 🤖 **AI:** LLM APIs, AI agents, RAG and automation to build and ship faster
 - ⚡ **Quality:** Core Web Vitals, technical SEO and clean UI
 
@@ -51,7 +51,7 @@ I also hold a **Master's in Rural Development** from Tribhuvan University, so I 
 | 📍 **Location** | Kathmandu, Nepal |
 | 💼 **Role** | Full Stack Developer |
 | 🚀 **Shipped** | 40+ websites & apps |
-| 👥 **Led** | ~70 interns, devs, QA, DevOps |
+| 👥 **Led** | 45+ interns |
 | 🎓 **Education** | BCA · Master's, Rural Dev. |
 | 🧪 **Learning** | Blockchain · AWS/Azure |
 | 🗣️ **Languages** | Nepali · English · Hindi |
