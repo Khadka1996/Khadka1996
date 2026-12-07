@@ -1,5 +1,5 @@
 <p>
-  <img align="left" src="https://komarev.com/ghpvc/?username=Khadka1996&label=PROFILE%20VIEWS&color=161b22&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
+  <img align="left" src="https://komarev.com/ghpvc/?username=Khadka1996&label=%F0%9F%91%80%20PROFILE%20VIEWS&color=1f8a70&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
   <a href="https://github.com/Khadka1996/Khadka1996/raw/main/Manish-Khadka-Resume.pdf"><img src="https://img.shields.io/badge/Download%20Resume-PDF-161b22?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0d1117" alt="Download resume (PDF)" /></a>
   <a href="https://wa.me/9779823153502"><img align="right" src="https://img.shields.io/badge/Hire%20Me%20%E2%86%92-161b22?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Hire Me - WhatsApp" /></a>
 </p>
