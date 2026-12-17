@@ -40,5 +40,5 @@ Full-stack developer with **4+ years of experience** building and shipping **40+
 Building out my blockchain knowledge through [Learning Blockchain in 15 Days](https://github.com/Khadka1996/Learning-Blockchain) and [30 Days of Building Blockchain](https://github.com/Khadka1996/30-Days-of-Building-Blockchain).
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Khadka1996&show_icons=true&hide=contribs&rank_icon=github&bg_color=0d1117&title_color=1DCD9F&icon_color=1DCD9F&text_color=E6EDF3&border_color=1DCD9F33&border_radius=12" alt="Manish's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Khadka1996&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=1DCD9F&icon_color=1DCD9F&text_color=E6EDF3&border_color=1DCD9F33&border_radius=12" alt="Manish's GitHub stats" />
 </p>
